@@ -1,0 +1,101 @@
+date,employee,category,merchant,amount,currency,status
+2024-01-01,Uma Adler,Meals,Skyline Air,240.00,EUR,approved
+2024-01-08,Nina Weber,Office Supplies,Cloud Stack Inc,42.00,USD,approved
+2024-01-15,Lena Bauer,Travel,Cloud Stack Inc,23.80,USD,approved
+2024-01-22,Rex Tanaka,Meals,City Taxi,78.90,USD,approved
+2024-01-30,Ravi Ortiz,Travel,City Taxi,23.80,EUR,rejected
+2024-02-06,Paul Reyes,Software,Cafe Verde,23.80,EUR,pending
+2024-02-13,Marco Lund,Meals,City Taxi,42.00,GBP,approved
+2024-02-21,Jude Khan,Software,Data Tools Ltd,23.80,USD,approved
+2024-02-28,Noah Stone,Office Supplies,Cafe Verde,42.00,USD,approved
+2024-03-06,Marco Iqbal,Phone & Internet,Metro Transit,8.50,USD,approved
+2024-03-14,Eve Fontes,Travel,City Taxi,8.50,GBP,approved
+2024-03-21,Ava Mori,Software,Cloud Stack Inc,23.80,USD,approved
+2024-03-28,Ravi Novak,Travel,Grand Hotel,78.90,USD,approved
+2024-04-04,Zoe Dubois,Meals,Data Tools Ltd,14.20,EUR,approved
+2024-04-12,Emil Iqbal,Travel,Lunch Box,8.50,EUR,approved
+2024-04-19,Dara Okafor,Meals,Data Tools Ltd,8.50,USD,approved
+2024-04-26,Yuki Lund,Meals,Grand Hotel,23.80,USD,approved
+2024-05-04,Mia Dubois,Meals,Cloud Stack Inc,42.00,USD,pending
+2024-05-11,Ravi Reyes,Travel,Cafe Verde,8.50,USD,approved
+2024-05-18,Kira Fontes,Meals,City Taxi,42.00,EUR,approved
+2024-05-26,Felix Cole,Software,Data Tools Ltd,240.00,USD,pending
+2024-06-02,Ava Okafor,Office Supplies,Lunch Box,42.00,GBP,approved
+2024-06-09,Sofia Park,Travel,LearnPro,14.20,GBP,approved
+2024-06-16,Mia Okafor,Client Entertainment,Paper & Co,42.00,USD,pending
+2024-06-24,Sofia Weber,Travel,City Taxi,129.00,USD,pending
+2024-07-01,Ava Lindt,Client Entertainment,LearnPro,42.00,GBP,approved
+2024-07-08,Omar Khan,Office Supplies,City Taxi,240.00,EUR,approved
+2024-07-16,Jude Moreau,Software,Lunch Box,8.50,USD,approved
+2024-07-23,Ruby Weber,Client Entertainment,Cafe Verde,8.50,GBP,approved
+2024-07-30,Leo Tanaka,Meals,LearnPro,78.90,USD,approved
+2024-08-07,Sofia Tanaka,Meals,Data Tools Ltd,23.80,USD,approved
+2024-08-14,Lena Vega,Training,Lunch Box,129.00,EUR,approved
+2024-08-21,Ines Vega,Travel,Rail Connect,240.00,USD,approved
+2024-08-28,Hugo Park,Office Supplies,Print Hub,23.80,EUR,approved
+2024-09-05,Rex Lund,Travel,LearnPro,42.00,EUR,pending
+2024-09-12,Nina Novak,Software,Metro Transit,78.90,EUR,pending
+2024-09-19,Ravi Fontes,Travel,Lunch Box,129.00,USD,rejected
+2024-09-27,Ines Moreau,Office Supplies,Grand Hotel,78.90,GBP,pending
+2024-10-04,Hugo Novak,Software,Skyline Air,14.20,USD,approved
+2024-10-11,Mia Vega,Training,Skyline Air,78.90,GBP,approved
+2024-10-19,Emil Reyes,Client Entertainment,Lunch Box,42.00,USD,approved
+2024-10-26,Dara Park,Travel,Rail Connect,129.00,EUR,approved
+2024-11-02,Felix Lindt,Client Entertainment,Grand Hotel,14.20,USD,pending
+2024-11-09,Marco Mori,Meals,Lunch Box,42.00,USD,approved
+2024-11-17,Hugo Klein,Travel,Rail Connect,14.20,USD,pending
+2024-11-24,Noah Dubois,Meals,Grand Hotel,8.50,USD,approved
+2024-12-01,Yuki Reyes,Travel,LearnPro,23.80,USD,approved
+2024-12-09,Sofia Marsh,Meals,Lunch Box,14.20,GBP,approved
+2024-12-16,Ravi Klein,Software,Lunch Box,14.20,USD,pending
+2024-12-23,Paul Tanaka,Travel,Print Hub,8.50,EUR,approved
+2024-12-31,Kai Ortiz,Travel,Skyline Air,23.80,USD,approved
+2025-01-07,Eve Khan,Client Entertainment,City Taxi,8.50,EUR,approved
+2025-01-14,Noah Bauer,Meals,Paper & Co,14.20,USD,pending
+2025-01-21,Eve Costa,Software,Rail Connect,14.20,USD,approved
+2025-01-29,Ines Fontes,Client Entertainment,Cloud Stack Inc,890.00,EUR,approved
+2025-02-05,Ian Silva,Travel,Cafe Verde,42.00,USD,approved
+2025-02-12,Mia Tanaka,Software,LearnPro,42.00,EUR,approved
+2025-02-20,Lena Ortiz,Client Entertainment,Cloud Stack Inc,14.20,USD,approved
+2025-02-27,Ravi Weber,Software,Cloud Stack Inc,42.00,USD,pending
+2025-03-06,Mia Park,Travel,Rail Connect,240.00,USD,approved
+2025-03-14,Tess Fontes,Office Supplies,Cloud Stack Inc,42.00,USD,approved
+2025-03-21,Ruby Park,Meals,Print Hub,129.00,EUR,approved
+2025-03-28,Liam Iqbal,Software,City Taxi,129.00,USD,approved
+2025-04-04,Uma Nair,Meals,Rail Connect,415.00,EUR,approved
+2025-04-12,Emil Lund,Software,Skyline Air,42.00,USD,rejected
+2025-04-19,Omar Khan,Meals,Lunch Box,78.90,USD,pending
+2025-04-26,Paul Stone,Office Supplies,Grand Hotel,8.50,EUR,approved
+2025-05-04,Ava Bauer,Training,Data Tools Ltd,23.80,EUR,approved
+2025-05-11,Omar Novak,Software,Cafe Verde,129.00,USD,approved
+2025-05-18,Ava Mori,Software,Grand Hotel,78.90,USD,approved
+2025-05-26,Kai Adler,Travel,Cloud Stack Inc,14.20,GBP,approved
+2025-06-02,Ruby Okafor,Travel,Cloud Stack Inc,8.50,EUR,approved
+2025-06-09,Felix Sato,Travel,Lunch Box,23.80,USD,rejected
+2025-06-16,Yuki Fontes,Office Supplies,Data Tools Ltd,14.20,USD,approved
+2025-06-24,Noah Lindt,Travel,Skyline Air,8.50,EUR,approved
+2025-07-01,Sam Khan,Meals,Paper & Co,14.20,EUR,approved
+2025-07-08,Sofia Adler,Travel,Paper & Co,42.00,USD,pending
+2025-07-16,Tess Riley,Training,LearnPro,8.50,USD,approved
+2025-07-23,Dara Voss,Office Supplies,City Taxi,14.20,USD,approved
+2025-07-30,Mia Park,Meals,Cloud Stack Inc,14.20,USD,approved
+2025-08-07,Rex Klein,Travel,City Taxi,78.90,USD,approved
+2025-08-14,Yuki Nair,Meals,City Taxi,890.00,USD,approved
+2025-08-21,Jude Vega,Client Entertainment,Rail Connect,42.00,EUR,rejected
+2025-08-28,Dara Riley,Software,Cloud Stack Inc,14.20,USD,approved
+2025-09-05,Zoe Berg,Phone & Internet,Skyline Air,78.90,USD,approved
+2025-09-12,Ines Lund,Meals,City Taxi,8.50,USD,pending
+2025-09-19,Tess Tanaka,Phone & Internet,Metro Transit,240.00,USD,pending
+2025-09-27,Leo Moreau,Meals,Metro Transit,129.00,USD,approved
+2025-10-04,Emil Novak,Training,Skyline Air,14.20,GBP,approved
+2025-10-11,Liam Klein,Software,Print Hub,129.00,EUR,rejected
+2025-10-19,Noah Khan,Client Entertainment,Print Hub,14.20,USD,approved
+2025-10-26,Jude Adler,Software,City Taxi,14.20,USD,approved
+2025-11-02,Nina Reyes,Meals,Skyline Air,8.50,USD,approved
+2025-11-09,Zoe Novak,Travel,Cafe Verde,78.90,USD,approved
+2025-11-17,Ravi Novak,Office Supplies,Lunch Box,129.00,USD,approved
+2025-11-24,Marco Silva,Meals,Skyline Air,8.50,EUR,approved
+2025-12-01,Dara Reyes,Phone & Internet,Cloud Stack Inc,78.90,GBP,approved
+2025-12-09,Uma Marsh,Meals,LearnPro,8.50,GBP,approved
+2025-12-16,Marco Haas,Client Entertainment,Rail Connect,14.20,USD,approved
+2025-12-23,Eve Khan,Client Entertainment,Metro Transit,890.00,USD,approved
